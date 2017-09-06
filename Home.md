@@ -1,23 +1,6 @@
 Welcome to the memorandum wiki!
 
-## [[プルリクエストまでの流れ|PullRequest]]
+### [[開発ブランチ作成|CreateBranch]]
 
-### コンソール ###
-差分確認
-git status 
+### [[プルリクエストまでの流れ|PullRequest]]
 
-追加
-git add <対象ファイル>
-
-ローカルコミット
-git commit -m 'コメント'
-
-個人githubにプッシュ
-git push
-
-
-### github ###
-
-![画像の説明](images/pullrequest.png)
-
-[[hoge|ほげ]]
