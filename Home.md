@@ -20,4 +20,4 @@ git push
 
 ![画像の説明](images/pullrequest.png)
 
-[[hoge/ほげ]]
+[[hoge|ほげ]]
