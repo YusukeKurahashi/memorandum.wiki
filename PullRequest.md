@@ -18,5 +18,3 @@ git push
 ・Assignees => 自分
 ・Labels => 適したもの
 ・Comment => コメント
-
-![画像の説明](images/pullrequest.png)
