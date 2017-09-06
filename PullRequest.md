@@ -14,7 +14,11 @@ git push
 
 ### github ###
 赤で囲んである箇所を修正し、リクエストを行う
+
 ・base => master
+
 ・Assignees => 自分
+
 ・Labels => 適したもの
+
 ・Comment => コメント
