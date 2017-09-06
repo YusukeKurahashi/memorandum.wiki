@@ -1,6 +1,6 @@
 Welcome to the memorandum wiki!
 
-プルリクエストまでの流れ
+## [[プルリクエストまでの流れ|PullRequest]]
 
 ### コンソール ###
 差分確認
