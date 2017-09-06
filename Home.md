@@ -14,7 +14,8 @@ git commit -m 'コメント'
 
 個人githubにプッシュ
 git push
-#############
+
 
 ### github ###
 
+![画像の説明](images/pullrequest.png)
