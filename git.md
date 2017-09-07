@@ -1,3 +1,5 @@
+[※詳しい・・・](http://qiita.com/ns777/items/b9d22a926ce82b3bceb3)
+
 ## branch管理系コマンド
 
 ### branch
