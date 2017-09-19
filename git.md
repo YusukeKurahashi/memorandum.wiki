@@ -44,6 +44,11 @@ git checkout -b <branch> <remote>/<branch>
 ```
 > ブランチ確認（リモート）を実行してブランチ名は調べる
 
+- ローカル変更取消
+```
+git checkout .
+```
+
 ## 取得系コマンド
 
 ### fetch(リモートの変更の取得)
